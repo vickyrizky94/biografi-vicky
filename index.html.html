@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>My Biografi Site</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+/* Background */
+body{
+background-image:url("background.jpg");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+color:white;
+}
+
+/* Navbar */
+nav{
+background:rgba(0,0,0,0.8);
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 20px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#4CAF50;
+}
+
+/* Header */
+header{
+text-align:center;
+padding:60px 20px;
+animation:fadeDown 1.5s ease;
+}
+
+/* Container */
+.container{
+display:flex;
+justify-content:center;
+padding:40px;
+}
+
+/* Card */
+.card{
+background:rgba(0,0,0,0.7);
+padding:30px;
+border-radius:15px;
+width:350px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+animation:fadeUp 1.5s ease;
+}
+
+/* Foto profil */
+.card img{
+width:160px;
+height:160px;
+border-radius:50%;
+border:5px solid #4CAF50;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+/* Bio */
+.bio p{
+margin:8px 0;
+font-size:17px;
+}
+
+/* Footer */
+footer{
+text-align:center;
+padding:15px;
+background:rgba(0,0,0,0.8);
+margin-top:40px;
+}
+
+/* Animasi */
+@keyframes fadeDown{
+from{
+opacity:0;
+transform:translateY(-50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Biografi</a>
+<a href="#">Kontak</a>
+</nav>
+
+<header>
+<h1>MY BIOGRAFI SITE</h1>
+<p>Website Biografi Pribadi</p>
+</header>
+
+<div class="container">
+<div class="card">
+
+<img src="foto.jpg" alt="Foto Profil">
+
+<h2>BIOGRAFI</h2>
+
+<div class="bio">
+<p><b>Nama:</b> Vicky Rizky Setyawan</p>
+<p><b>Tahun Lahir:</b> 1994</p>
+<p><b>Tempat Lahir:</b> Jombang</p>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 My Biografi Site</p>
+</footer>
+
+</body>
+</html>
